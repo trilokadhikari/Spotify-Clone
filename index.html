@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player:Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="Assets/Images/favicon.svg" sizes="any">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav">
+                <div class="logo">
+                    <img src="Assets/Images/logo.svg" alt="#logo">
+                </div>
+
+                <div class="homeAndSearch">
+                    <div class="home">
+                        <img src="Assets/Images/home.svg" alt="Home">
+                    </div>
+
+                    <div class="search">
+                        <img src="Assets/Images/search.svg" class="searchImg" alt="Search">
+                        <input type="text" class="searchInput" placeholder="What do you want to play?">
+                        <div class="divider1"></div>
+                        <img src="Assets/Images/browse.svg" class="browseImg" alt="Browse">
+                    </div>
+                </div>
+
+                <div class="premium-download">
+                    <button class="premiumBtn">Premium</button>
+                    <button class="supportBtn">Support</button>
+                    <button class="downloadBtn">Download</button>
+                </div>
+
+                <div class="divider2"></div>
+
+                <div class="install">
+                    <button><img src="Assets/Images/install.svg" alt="Install">Install App</button>
+                </div>
+
+                <div class="sign-log">
+                    <button class="signUpBtn">Sign up</button>
+                    <button class="logInBtn">Log in</button>
+                </div>
+
+
+            </div>
+
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside>
+            <div class="left">
+                <div class="library">
+                    <div class="libHeader">
+                        <h1>Your Library</h1>
+                            <button class="create"><img src="Assets/Images/plus.svg" alt="Create"> Create</button>
+                    </div>
+
+                    <div class="libPlates">
+                        <div class="headText">Create your first playlist</div>
+                        <div class="pText">It's easy, we'll help you</div>
+                        <button>Create playlist</button>
+                    </div>
+
+                    <div class="libPlates">
+                        <div class="headText">Let's find some podcast to follow</div>
+                        <div class="pText">We'll keep you updated on new episodes</div>
+                        <button>Browse podcasts</button>
+                    </div>
+
+                </div>
+
+                <div class="leftFooter">
+                    <div class="footerLinks">
+                        <a href="#">Legal</a>
+                        <a href="#">Safety & Privacy Center</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">About Ads</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                    <a style="color: white; font-size: 12px; font-weight: 400; display: block; padding-top: 15px;"
+                        href="#">Cookies</a>
+                    <div class="langBtn">
+                        <button><img src="Assets/Images/language.svg" alt="SelectLanguage" width="15">English</button>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <main>
+            <div class="right">
+                <div class="slider">
+                    <div class="sliderHead">
+                        <a href="">Trending Songs</a>
+                    </div>
+
+                    <div class="sliderCard">
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_11.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Udi Udi</div>
+                            <div class="cardDescription">Aneesh, Sarkar, Hruday</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_12.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Juni</div>
+                            <div class="cardDescription">Sajan Raj Vaidya</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_13.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Arz Kya Hai | Coke Studio Bharat</div>
+                            <div class="cardDescription">Anuv Jain</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_14.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button><!-- <button class="play"></button> -->
+                            <div class="cardTitle">Champions (WC 26)</div>
+                            <div class="cardDescription">IShowSpeed</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_15.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Safar</div>
+                            <div class="cardDescription">Bayaan, Sherazam</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_16.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Gajale Sunchari</div>
+                            <div class="cardDescription">Sujan Chapagain, ArtMandu</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_17.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Hatkadi-Diamond</div>
+                            <div class="cardDescription">VTEN</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_18.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Maula Maula</div>
+                            <div class="cardDescription">Kunal Ganjawala, Richa Sharma</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_19.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Chicago</div>
+                            <div class="cardDescription">Micheal Jackson</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_20.jpg" alt="Udi Udi" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+
+
+                            </button>
+                            <div class="cardTitle">Ucha Lamba Kad Forever</div>
+                            <div class="cardDescription">Anand Raj Anand, Vikram Montrose</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="sliderHead">
+                        <a href="">Popular Artists</a>
+                    </div>
+
+                    <div class="sliderCard">
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_21.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Pritam</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_22.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Sushant KC</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_23.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">John Rai</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_24.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Purna Rai</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_25.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Arjit Singh</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_26.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Atif Aslam</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_27.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Yabesh Thapa</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_28.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Sajjan Raj Vaidya</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_29.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Oasis Thapa</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                        <div class="cards2">
+                            <img src="Assets/Images/cardImage_30.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Tribial Rain</div>
+                            <div class="cardDescription">Artist</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="sliderHead">
+                        <a href="">Popular albums and singles</a>
+                    </div>
+
+                    <div class="sliderCard">
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_31.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Roka Yo Samay</div>
+                            <div class="cardDescription">Tribial Rain</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_32.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Monkey Temple Nepal</div>
+                            <div class="cardDescription">Monkey Temple Nepal</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_33.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">HIT ME HARD AND SOFT</div>
+                            <div class="cardDescription">Billie Eilish</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_34.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Maya Ma(2018 Compilation)</div>
+                            <div class="cardDescription">Sushant KC</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_35.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Dhanyabaad</div>
+                            <div class="cardDescription">Sabin Rai & The Pharaoh</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_36.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Best of Romance: Atif Aslam</div>
+                            <div class="cardDescription">Atif Aslam, Pritam, Sachin Gupta</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_37.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Ghar Gaun</div>
+                            <div class="cardDescription">AXIX</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_38.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Bimbaakash</div>
+                            <div class="cardDescription">Bartika Eam Rai</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_39.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Rangamanch ko Rang</div>
+                            <div class="cardDescription">Sabin Rai</div>
+                        </div>
+                        <div class="cards1">
+                            <img src="Assets/Images/cardImage_40.jpg" alt="" width="150px">
+                            <button class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="48" height="48"
+                                    fill="none">
+                                    <circle cx="12" cy="12" r="10" fill="#00C853"></circle>
+                                    <path d="M10 8L16 12L10 16V8Z" fill="black"></path>
+                                </svg>
+                            </button>
+                            <div class="cardTitle">Mero Prayash</div>
+                            <div class="cardDescription">The Edge Brand</div>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+                <footer>
+                    <div class="footer">
+                        <div class="footerLinks">
+                            <div class="footCols">
+                                <p>Company</p>
+                                <a href="">About</a>
+                                <a href="">Jobs</a>
+                                <a href="">For the Record</a>
+                            </div>
+
+                            <div class="footCols">
+                                <p>Communities</p>
+                                <a href="">For Artists</a>
+                                <a href="">Developers</a>
+                                <a href="">Advertising</a>
+                                <a href="">Investors</a>
+                                <a href="">Vendors</a>
+                            </div>
+                            <div class="footCols">
+                                <p>Useful links</p>
+                                <a href="">Support</a>
+                                <a href="">Free Mobile App</a>
+                                <a href="">Popular by Country</a>
+                                <a href="">Import your music</a>
+                            </div>
+                            <div class="footCols">
+                                <p>Spotify Plans</p>
+                                <a href="">Premium Individual</a>
+                                <a href="">Premium Duo</a>
+                                <a href="">Premium Family</a>
+                                <a href="">Premium Student</a>
+                                <a href="">Spotify Free</a>
+                            </div>
+
+                        </div>
+
+                        <div class="socialLinks">
+                            <div class="sLink"><a href=""><img src="Assets/Images/insta.svg" alt="Instagram"
+                                        width="20px"></a></div>
+                            <div class="sLink"><a href=""><img src="Assets/Images/twitter.svg" alt="Instagram"
+                                        width="20px"></a></div>
+                            <div class="sLink"><a href=""><img src="Assets/Images/facebook.svg" alt="Instagram"
+                                        width="20px"></a></div>
+                        </div>
+                    </div>
+
+                    <br><br><br>
+
+                    <hr>
+
+                    <br><br><br>
+
+                    <p>&copy; 2026 Spotify AB</p>
+
+                    <br><br><br>
+
+                </footer>
+            </div>
+
+        </main>
+
+    </div>
+
+    <div class="bottom">
+        <div class="bLeft">
+            <div class="preview">Preview of Spotify</div>
+            <div class="signUpTxt">Sign up to get unlimited songs and podcasts with occasional ads. No credit card
+                needed.</div>
+        </div>
+
+        <div class="bRight">
+            <button>Sign up for free</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
